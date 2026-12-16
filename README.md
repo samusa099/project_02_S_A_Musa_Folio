@@ -66,7 +66,9 @@ cd project_02_S_A_Musa_Folio
 
 Open `index.html` in a browser or use **VS Code Live Server**.
 
-> Replace template biography, skills, services, project claims, social links, and contact information before public use.
+## 🙏 Attribution
+
+Built on the Folio Bootstrap template, customised with my own content during my web-development training.
 
 ## 👤 Author
 
